@@ -50,11 +50,16 @@ class Employee(Details):
         self.department = department
 
     def getEmployeeDetails(self):
+
         print("\nEmployee Details")
+
         print("Name:", self.getName())
+
         print("Age:", self.getAge())
+
         print("Employee ID:", self.employee_id)
-        print("Department:", self.department)
+
+        print("Department:", self.department
 
 class Patient(Details):
     def __init__(self, name, age, patient_id, disease):
@@ -63,22 +68,34 @@ class Patient(Details):
         self.disease = disease
 
     def getPatientDetails(self):
+
         print("\nPatient Details")
+
         print("Name:", self.getName())
+
         print("Age:", self.getAge())
+
         print("Patient ID:", self.patient_id)
+
         print("Disease:", self.disease)
 
 emp = Employee(
     input("Enter employee name: "),
+
     int(input("Enter employee age: ")),
+
     input("Enter employee ID: "),
+
     input("Enter department: ")
+
 )
 pat = Patient(
     input("Enter patient name: "),
+
     int(input("Enter patient age: ")),
+
     input("Enter patient ID: "),
+
     input("Enter disease: ")
 )
 
