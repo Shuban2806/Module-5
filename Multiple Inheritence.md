@@ -24,17 +24,14 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-```
-# Get user input
+```# Get user input
 a = int(input("Enter first number: "))
 print()
 b = int(input("Enter second number: "))
 print()
 
-# Create an object of Derived class
 obj = Derived()
 
-# Display results
 print("Addition:", obj.Summation(a, b))
 print()
 print("Subtraction:", obj.Subtraction(a, b))
