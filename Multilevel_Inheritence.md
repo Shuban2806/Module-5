@@ -67,10 +67,16 @@ print("Location:", obj.getLocation())
 
 ## Sample Output
 Enter name: Ravi
+
 Enter age: 20
+
 Enter location: Chennai
+
 Name: Ravi
+
 Age: 20
+
 Location: Chennai
+
 ## Result
 Thus, a Python program using multilevel inheritance to get and display a person's name, age, and location was written and executed successfully, and the output was verified.
