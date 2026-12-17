@@ -31,7 +31,9 @@ obj.show()
 
 ## Output
 Enter the student's name: Priya
+
 This is non-parameterized constructor
+
 Welcome Priya
 
 ## Result
